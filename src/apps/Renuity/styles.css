@@ -1,0 +1,51 @@
+/* Renuity scoped styles — brand color overrides for tokens used inside the sub-app. */
+
+@theme {
+  --color-sage: #b7c4bf;
+  --color-tan: #d69e6b;
+  --color-green: #124542;
+}
+
+[data-app="renuity"] {
+  /* Renuity brand palette */
+  --sage: #b7c4bf;
+  --tan: #d69e6b;
+  --navy: #041c3f;
+
+  /* Override theme tokens to Renuity look while scoped */
+  --background: #ffffff;
+  --foreground: #343a40;
+  --card: #ffffff;
+  --card-foreground: #343a40;
+  --popover: #ffffff;
+  --popover-foreground: #343a40;
+  --primary: #c96e31;
+  --primary-foreground: #ffffff;
+  --secondary: #124542;
+  --secondary-foreground: #ffffff;
+  --muted: #f8f9fa;
+  --muted-foreground: #6c757d;
+  --accent: #b7c4bf;
+  --accent-foreground: #343a40;
+  --destructive: #dc3545;
+  --border: #e0e0e0;
+  --input: #e0e0e0;
+  --ring: #c96e31;
+  --chart-1: #c96e31;
+  --chart-2: #124542;
+  --chart-3: #d69e6b;
+  --chart-4: #b7c4bf;
+  --chart-5: #041c3f;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #343a40;
+  --sidebar-primary: #c96e31;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f8f9fa;
+  --sidebar-accent-foreground: #343a40;
+  --sidebar-border: #e0e0e0;
+  --sidebar-ring: #c96e31;
+
+  font-family: "Open Sans", "Helvetica", "Arial", sans-serif;
+  background: var(--background);
+  color: var(--foreground);
+}

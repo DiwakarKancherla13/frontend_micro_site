@@ -1,0 +1,309 @@
+[
+  {
+    "id": "gre-candidate-flow",
+    "title": "GRE Candidate Flow",
+    "category": "Educational",
+    "description": "We have developed a GRE Candidate Flow that enables candidates to perform necessary safety checks before the examination. This ensures a secure and smooth process, allowing candidates to proceed with the exam confidently.",
+    "demoUrl": "/gre-new-proctor",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A guided pre-exam safety workflow for GRE candidates that validates identity, environment, and device readiness before the test begins.",
+      "steps": [
+        "Candidate signs in and consents to proctoring.",
+        "Live camera and microphone checks confirm device readiness.",
+        "ID verification and 360° room scan are captured.",
+        "AI agents validate the environment and flag anomalies.",
+        "Once cleared, the candidate is admitted into the exam."
+      ]
+    }
+  },
+  {
+    "id": "intelligent-pricing-and-risk-orchestration",
+    "title": "Intelligent Pricing and Risk Orchestration",
+    "category": "Insurance",
+    "description": "Policy filing automation: extract policy and bill data, validate partner details, and orchestrate the downstream workflow end-to-end.",
+    "demoUrl": "/intelligent-pricing-and-risk-orchestration",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Multi-agent pipeline that ingests policy and billing documents, validates them, detects risk, and writes clean records into the system of record.",
+      "steps": [
+        "Upload a policy or bill document (or pick a sample).",
+        "Extraction agent pulls structured fields from the PDF.",
+        "Validation agent checks partner and policy details.",
+        "Risk detection agent flags anomalies and exposures.",
+        "Approved records are inserted into the database with full audit."
+      ]
+    }
+  },
+  {
+    "id": "contact-centre-reimagination",
+    "title": "Contact Centre Reimagination",
+    "category": "Customer Support",
+    "description": "AI voice contact centre: real-time voice agent powered by LiveKit and Lyzr that answers customer queries and seamlessly escalates to a human agent when needed.",
+    "demoUrl": "/contact-centre-reimagination",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A real-time voice contact centre where an AI agent handles calls and escalates to a human when the conversation requires it.",
+      "steps": [
+        "Customer starts a voice session in the browser.",
+        "LiveKit streams audio to the Lyzr voice agent.",
+        "Agent answers questions using your knowledge base.",
+        "If escalation is detected, the call routes to a human.",
+        "Full transcript and recording are saved for QA."
+      ]
+    }
+  },
+  {
+    "id": "lending-origination-and-credit-assist",
+    "title": "Lending Origination and Credit Assist",
+    "category": "Banking",
+    "description": "End-to-end business loan eligibility: document intake, financial spreading, credit policy checks, risk assessment, and instant decisioning powered by Lyzr agents.",
+    "demoUrl": "/lending-origination-and-credit-assist",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Business loan origination workflow that takes an applicant from document upload to an instant credit decision.",
+      "steps": [
+        "Applicant uploads financials and KYC documents.",
+        "Spreading agent normalizes the financial statements.",
+        "Credit policy agent runs eligibility and covenant checks.",
+        "Risk agent scores the application and flags exceptions.",
+        "Decision (approve / refer / decline) is returned with rationale."
+      ]
+    }
+  },
+  {
+    "id": "customer-ai-super-agent",
+    "title": "Customer AI Super Agent",
+    "category": "Customer Support",
+    "description": "Personalized financial customer agent: collects profile context, sends it with every query to backend agents, and escalates to a human advisor when stress is detected.",
+    "demoUrl": "/customer-ai-super-agent",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A personalized financial assistant that uses customer profile context on every query and escalates when the customer shows stress.",
+      "steps": [
+        "Customer completes a short profile onboarding.",
+        "Profile context is attached to every chat message.",
+        "Backend agents tailor answers to the customer's situation.",
+        "Sentiment monitoring watches for stress signals.",
+        "Stressed conversations are handed off to a human advisor."
+      ]
+    }
+  },
+  {
+    "id": "loan-servicing",
+    "title": "Loan Servicing Hub",
+    "category": "Banking",
+    "description": "Reconcile OCR-extracted loan documents against bank servicing records: side-by-side comparison, human-in-the-loop approvals, and full audit trail of every change.",
+    "demoUrl": "/loan-servicing",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Reconciles OCR-extracted loan documents against the servicing system of record with human-in-the-loop approvals.",
+      "steps": [
+        "Upload a loan statement or modification PDF.",
+        "OCR agent extracts borrower, principal, and APR.",
+        "Borrower is matched to an existing loan record.",
+        "Reviewer approves each field change individually.",
+        "Every approved update is logged in an audit trail."
+      ]
+    }
+  },
+  {
+    "id": "engineering-and-sdlc",
+    "title": "AI-Assisted SDLC Console",
+    "category": "Engineering",
+    "description": "Agentic AI embedded across the delivery lifecycle: requirements engineering, quality advisory, and delivery orchestration agents process every change request with traceable reasoning.",
+    "demoUrl": "/Engineering_And_SDLC",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A three-stage agent pipeline that turns a software change request into a delivery recommendation with risk, confidence, and reasoning.",
+      "steps": [
+        "Engineer enters a change request or user story.",
+        "Requirements Engineering agent checks clarity and completeness.",
+        "Quality Advisor agent reviews delivery risk and testing gaps.",
+        "Delivery Orchestrator decides auto-deploy vs human review.",
+        "Decision panel shows risk, confidence, and traceable reasoning."
+      ]
+    }
+  },
+  {
+    "id": "rm-copilot",
+    "title": "RM Copilot",
+    "category": "Banking",
+    "description": "AI-powered Relationship Manager dashboard: enter a Customer ID or natural-language query and get a structured 360° report — profile, financial health, properties, loans, investments, alerts, and personalized offers.",
+    "demoUrl": "/RM_Copilot",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A single-pane RM dashboard where a query is sent to a Lyzr agent and rendered back as a rich, structured customer report.",
+      "steps": [
+        "RM enters a Customer ID or natural-language question.",
+        "Query is sent to the Lyzr inference endpoint with RM context.",
+        "Agent fetches customer profile, finances, loans, and offers.",
+        "Response is returned as structured markdown.",
+        "Dashboard renders tables, alerts, and smart-quote offers."
+      ]
+    }
+  },
+  {
+    "id": "coi-insight",
+    "title": "COI Insight Hub",
+    "category": "Insurance",
+    "description": "AI-powered Certificate of Insurance (COI) extractor: upload a PDF and get structured data — issue date, signature, producer, insured, insurers, coverages, policy numbers, and limits.",
+    "demoUrl": "/COI_Insight",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Uploads a COI document, runs OCR + extraction via a Lyzr agent, and renders a fully structured dashboard of the certificate.",
+      "steps": [
+        "User uploads a PDF or PNG (or picks a sample).",
+        "File is uploaded to the Lyzr asset store.",
+        "Extraction agent reads the document and returns structured JSON.",
+        "Producer, insured, insurers, and coverages are parsed and validated.",
+        "Dashboard renders parties, coverages, limits, and signature status."
+      ]
+    }
+  },
+  {
+    "id": "process-re-engineering-console",
+    "title": "Process Re-Engineering Console",
+    "category": "Operations",
+    "description": "Multi-agent customer service console: orchestrator routes intents, domain agents execute, policy & compliance gates the decision, and outcome monitoring closes the loop.",
+    "demoUrl": "/Process_Re-Engineering_Console",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "An end-to-end agentic console that classifies a customer issue, executes the right domain action, applies policy/compliance, and monitors the outcome.",
+      "steps": [
+        "Customer describes their issue in chat.",
+        "Orchestrator agent classifies intent and routes to a domain agent.",
+        "Domain agent (fraud, complaints, etc.) executes the action.",
+        "Policy & compliance agent approves, blocks, or escalates.",
+        "Outcome monitoring agent records insights for the next case."
+      ]
+    }
+  },
+  {
+    "id": "mortgage-assistance",
+    "title": "Mortgage Assistance Platform",
+    "category": "Banking",
+    "description": "End-to-end mortgage servicing console for BPM, LMS, MIR and MSP workflows with role-based access for admins and evaluators.",
+    "demoUrl": "/Mortgage_Assistance",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Role-based mortgage workflow console where admins manage evaluators and evaluators progress loan cases through BPM → LMS → MIR → MSP stages.",
+      "steps": [
+        "User signs in with email (admin shortcut or evaluator lookup).",
+        "Sidebar exposes BPM, LMS, MIR, MSP and evaluator management.",
+        "Pick a loan from a stage list to open its detail view.",
+        "Run AI agent extraction/validation on the loan case.",
+        "Promote the case to the next stage in the pipeline."
+      ]
+    }
+  },
+  {
+    "id": "lbg-fraud",
+    "title": "Bank Virtual Assistant",
+    "category": "Banking",
+    "description": "Conversational banking assistant that surfaces account details, recent transactions, FAQs and fraud-aware support in a single chat experience.",
+    "demoUrl": "/Bank_Virtual_Assistant",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A virtual banking assistant chat interface with quick-action shortcuts to account info, transactions, FAQs and fraud support.",
+      "steps": [
+        "Customer opens the assistant and sees quick actions in the sidebar.",
+        "They can chat freely or jump to Account Details / Transactions pages.",
+        "Backend chat API handles intent and returns markdown responses.",
+        "FAQ and Contact Support pages provide self-serve help.",
+        "Fraud-aware flows escalate suspicious activity to support."
+      ]
+    }
+  },
+  {
+    "id": "anz-bank",
+    "title": "Bank Demo - CA",
+    "category": "Banking",
+    "description": "Six-step candidate verification console: bulk-upload ATE forms, interim reports, MOJ checks, prior experience and service letters, then run OCR + agent extraction and a final assessment per session.",
+    "demoUrl": "/Bank_Demo_CA",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Operators create a candidate session, upload all required PDFs in one go, and step through OCR + agent verification before a final assessment.",
+      "steps": [
+        "Operator creates a session for a new candidate.",
+        "Bulk-upload modal collects all 5 documents (or pick samples).",
+        "Each step runs OCR followed by a dedicated extraction agent.",
+        "Step results are reviewed inline with extracted fields and verdicts.",
+        "Final assessment aggregates all steps into a summary view."
+      ]
+    }
+  },
+  {
+    "id": "transunion",
+    "title": "Voice Support Bot",
+    "category": "Customer Support",
+    "description": "Real-time AI voice support agent: customers start a LiveKit voice session, get guided answers, and the call is transcribed and stored in history.",
+    "demoUrl": "/Voice_Support_Bot",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "Operator picks a device/customer, starts a Lyzr-backed LiveKit voice session, and the agent handles the call with live transcription and post-call history.",
+      "steps": [
+        "Operator selects a customer device from the left panel.",
+        "Clicking the mic creates a Lyzr session and joins the LiveKit room.",
+        "Two-way audio streams while transcripts are captured live.",
+        "Agent answers data-incident questions and escalates when needed.",
+        "Ending the call saves duration, device and transcript into Call History."
+      ]
+    }
+  },
+  {
+    "id": "comcast",
+    "title": "Comcast Xfinity Support",
+    "category": "Telecom",
+    "description": "Xfinity customer support chat powered by a Lyzr master orchestrator agent that verifies users, triages issues, and resolves them in-conversation.",
+    "demoUrl": "/Comcast",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A branded Xfinity support chat that routes every customer message through a Lyzr master orchestrator agent for verification, triage, and resolution.",
+      "steps": [
+        "Customer opens the Xfinity Support chat and is greeted by the agent.",
+        "Each message is sent to the Lyzr master orchestrator with a stable session id.",
+        "The agent verifies the user, triages the issue, and replies in real time.",
+        "Responses are de-duplicated and rendered in a clean chat UI.",
+        "New Chat resets the session for a fresh support conversation."
+      ]
+    }
+  },
+  {
+    "id": "renuity",
+    "title": "Renuity Customer Support & Feedback",
+    "category": "Home Services",
+    "description": "Voice-AI customer support and feedback dashboard for Renuity kitchen refacing: trigger outbound calls, stream live transcripts, and review booking & conversation insights.",
+    "demoUrl": "/Renuity",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "An ops console for Renuity that triggers AI voice calls, streams live transcripts, and surfaces booking and conversation analytics in one dashboard.",
+      "steps": [
+        "Open the Dashboard to see KPIs, call status and booking breakdowns.",
+        "Click New Session to start an outbound AI voice call.",
+        "Live transcript streams in via SSE while the call is in progress.",
+        "Browse Call History to review past calls, durations, and turns.",
+        "Open any entry to view the full transcript and call summary."
+      ]
+    }
+  },
+  {
+    "id": "polysync",
+    "title": "PoliSync Policy Compliance",
+    "category": "Compliance",
+    "description": "Policy compliance workspace: check policies for issues, surface conflicts, manage the policy database, run readability analysis, and chat with a policy assistant.",
+    "demoUrl": "/Polysync",
+    "readmeUrl": "#",
+    "howItWorks": {
+      "summary": "A multi-tool policy compliance console that combines policy checks, conflict detection, a policy database, readability analysis and a chat assistant.",
+      "steps": [
+        "Open the Dashboard for compliance KPIs and regulatory updates.",
+        "Use Check Policy to scan a document and review remediations.",
+        "Browse Conflicts to compare overlapping or contradicting policies.",
+        "Manage approved and review-pending policies in the Policy Database.",
+        "Run Readability analysis or ask the Chat Assistant for guidance."
+      ]
+    }
+  }
+]
+

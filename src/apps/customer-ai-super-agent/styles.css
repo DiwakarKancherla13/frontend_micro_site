@@ -1,0 +1,43 @@
+/* Customer AI Super Agent — scoped Deep Navy & Teal Fintech theme */
+
+[data-app="customer-ai-super-agent"],
+.customer-ai-super-agent-root {
+  --background: 220 20% 97%;
+  --foreground: 220 30% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 30% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 30% 10%;
+  --primary: 199 89% 48%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 25% 92%;
+  --secondary-foreground: 220 30% 20%;
+  --muted: 220 20% 94%;
+  --muted-foreground: 220 15% 45%;
+  --accent: 168 76% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 20% 88%;
+  --input: 220 20% 88%;
+  --ring: 199 89% 48%;
+  --radius: 0.75rem;
+  --navy: 220 35% 15%;
+  --navy-light: 220 30% 25%;
+}
+
+.gradient-primary {
+  background-image: linear-gradient(135deg, hsl(199 89% 48%) 0%, hsl(168 76% 42%) 100%);
+  color: #fff;
+}
+
+.gradient-navy {
+  background-image: linear-gradient(180deg, hsl(220 35% 15%) 0%, hsl(220 30% 25%) 100%);
+  color: hsl(220 15% 95%);
+}
+
+.glass-card {
+  background-color: hsla(0, 0%, 100%, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid hsla(220, 20%, 88%, 0.5);
+}

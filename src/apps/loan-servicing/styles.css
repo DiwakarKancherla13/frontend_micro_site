@@ -1,0 +1,165 @@
+/* Loan Servicing Hub — scoped styles (plain CSS, HSL tokens mirrored from source project) */
+
+[data-app="loan-servicing"] {
+  --background: 220 20% 97%;
+  --foreground: 222 47% 11%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+
+  --primary: 222 47% 20%;
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 220 14% 96%;
+  --secondary-foreground: 222 47% 20%;
+
+  --muted: 220 14% 96%;
+  --muted-foreground: 220 9% 46%;
+
+  --accent: 173 58% 39%;
+  --accent-foreground: 0 0% 100%;
+
+  --success: 142 71% 45%;
+  --success-foreground: 0 0% 100%;
+  --success-light: 142 76% 94%;
+
+  --warning: 38 92% 50%;
+  --warning-foreground: 0 0% 100%;
+  --warning-light: 48 100% 96%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --destructive-light: 0 86% 97%;
+
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 222 47% 20%;
+
+  --radius: 0.75rem;
+
+  --shadow-sm: 0 1px 2px 0 hsl(220 13% 91% / 0.5);
+  --shadow-md: 0 4px 6px -1px hsl(220 13% 91% / 0.4), 0 2px 4px -2px hsl(220 13% 91% / 0.3);
+  --shadow-lg: 0 10px 15px -3px hsl(220 13% 91% / 0.3), 0 4px 6px -4px hsl(220 13% 91% / 0.2);
+  --shadow-card: 0 1px 3px 0 hsl(220 13% 91% / 0.3), 0 1px 2px -1px hsl(220 13% 91% / 0.3);
+
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  min-height: 100vh;
+}
+
+/* Token → utility mapping (Tailwind classes used by app components) */
+[data-app="loan-servicing"] .bg-background { background-color: hsl(var(--background)); }
+[data-app="loan-servicing"] .text-background { color: hsl(var(--background)); }
+[data-app="loan-servicing"] .bg-foreground { background-color: hsl(var(--foreground)); }
+[data-app="loan-servicing"] .text-foreground { color: hsl(var(--foreground)); }
+[data-app="loan-servicing"] .bg-card { background-color: hsl(var(--card)); }
+[data-app="loan-servicing"] .text-card-foreground { color: hsl(var(--card-foreground)); }
+[data-app="loan-servicing"] .bg-popover { background-color: hsl(var(--popover)); }
+[data-app="loan-servicing"] .text-popover-foreground { color: hsl(var(--popover-foreground)); }
+[data-app="loan-servicing"] .bg-primary { background-color: hsl(var(--primary)); }
+[data-app="loan-servicing"] .text-primary { color: hsl(var(--primary)); }
+[data-app="loan-servicing"] .text-primary-foreground { color: hsl(var(--primary-foreground)); }
+[data-app="loan-servicing"] .bg-primary-foreground { background-color: hsl(var(--primary-foreground)); }
+[data-app="loan-servicing"] .border-primary { border-color: hsl(var(--primary)); }
+[data-app="loan-servicing"] .bg-secondary { background-color: hsl(var(--secondary)); }
+[data-app="loan-servicing"] .text-secondary-foreground { color: hsl(var(--secondary-foreground)); }
+[data-app="loan-servicing"] .bg-muted { background-color: hsl(var(--muted)); }
+[data-app="loan-servicing"] .text-muted-foreground { color: hsl(var(--muted-foreground)); }
+[data-app="loan-servicing"] .bg-accent { background-color: hsl(var(--accent)); }
+[data-app="loan-servicing"] .text-accent { color: hsl(var(--accent)); }
+[data-app="loan-servicing"] .text-accent-foreground { color: hsl(var(--accent-foreground)); }
+[data-app="loan-servicing"] .border-accent { border-color: hsl(var(--accent)); }
+[data-app="loan-servicing"] .bg-destructive { background-color: hsl(var(--destructive)); }
+[data-app="loan-servicing"] .text-destructive { color: hsl(var(--destructive)); }
+[data-app="loan-servicing"] .text-destructive-foreground { color: hsl(var(--destructive-foreground)); }
+[data-app="loan-servicing"] .border-border { border-color: hsl(var(--border)); }
+[data-app="loan-servicing"] .border-input { border-color: hsl(var(--input)); }
+[data-app="loan-servicing"] .ring-ring { --tw-ring-color: hsl(var(--ring)); }
+[data-app="loan-servicing"] .focus-visible\:ring-ring:focus-visible { --tw-ring-color: hsl(var(--ring)); }
+
+/* Status semantic helpers */
+[data-app="loan-servicing"] .text-success { color: hsl(var(--success)); }
+[data-app="loan-servicing"] .bg-success { background-color: hsl(var(--success)); }
+[data-app="loan-servicing"] .border-success { border-color: hsl(var(--success)); }
+[data-app="loan-servicing"] .bg-success-light { background-color: hsl(var(--success-light)); }
+[data-app="loan-servicing"] .border-success\/20 { border-color: hsl(var(--success) / 0.2); }
+[data-app="loan-servicing"] .border-success\/30 { border-color: hsl(var(--success) / 0.3); }
+[data-app="loan-servicing"] .border-l-success { border-left-color: hsl(var(--success)); }
+
+[data-app="loan-servicing"] .text-warning { color: hsl(var(--warning)); }
+[data-app="loan-servicing"] .bg-warning { background-color: hsl(var(--warning)); }
+[data-app="loan-servicing"] .border-warning { border-color: hsl(var(--warning)); }
+[data-app="loan-servicing"] .bg-warning-light { background-color: hsl(var(--warning-light)); }
+[data-app="loan-servicing"] .bg-warning-light\/50 { background-color: hsl(var(--warning-light) / 0.5); }
+[data-app="loan-servicing"] .border-warning\/20 { border-color: hsl(var(--warning) / 0.2); }
+[data-app="loan-servicing"] .border-l-warning { border-left-color: hsl(var(--warning)); }
+
+[data-app="loan-servicing"] .bg-destructive-light { background-color: hsl(var(--destructive-light)); }
+[data-app="loan-servicing"] .border-destructive\/20 { border-color: hsl(var(--destructive) / 0.2); }
+
+/* Custom components */
+[data-app="loan-servicing"] .card-elevated {
+  background-color: hsl(var(--card));
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  box-shadow: var(--shadow-card);
+}
+[data-app="loan-servicing"] .badge-success {
+  background-color: hsl(var(--success-light));
+  color: hsl(var(--success));
+  border: 1px solid hsl(var(--success) / 0.2);
+}
+[data-app="loan-servicing"] .badge-warning {
+  background-color: hsl(var(--warning-light));
+  color: hsl(var(--warning));
+  border: 1px solid hsl(var(--warning) / 0.2);
+}
+[data-app="loan-servicing"] .badge-error {
+  background-color: hsl(var(--destructive-light));
+  color: hsl(var(--destructive));
+  border: 1px solid hsl(var(--destructive) / 0.2);
+}
+[data-app="loan-servicing"] .row-action-required {
+  background-color: hsl(var(--warning-light) / 0.5);
+  border-left: 4px solid hsl(var(--warning));
+}
+[data-app="loan-servicing"] .field-updated {
+  background-color: hsl(var(--success-light));
+  border: 1px solid hsl(var(--success) / 0.3);
+  border-radius: 0.375rem;
+}
+[data-app="loan-servicing"] .comparison-arrow {
+  color: hsl(var(--accent));
+  font-weight: 700;
+}
+
+/* Utilities */
+[data-app="loan-servicing"] .transition-smooth { transition: all 200ms ease-in-out; }
+[data-app="loan-servicing"] .hover-lift { transition: all 200ms ease-in-out; }
+[data-app="loan-servicing"] .hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+[data-app="loan-servicing"] .skeleton-pulse {
+  background-color: hsl(var(--muted));
+  border-radius: 0.25rem;
+  animation: loan-servicing-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+[data-app="loan-servicing"] .focus-ring:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring));
+}
+[data-app="loan-servicing"] .shadow-card { box-shadow: var(--shadow-card); }
+[data-app="loan-servicing"] .shadow-sm { box-shadow: var(--shadow-sm); }
+[data-app="loan-servicing"] .shadow-md { box-shadow: var(--shadow-md); }
+[data-app="loan-servicing"] .shadow-lg { box-shadow: var(--shadow-lg); }
+
+@keyframes loan-servicing-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

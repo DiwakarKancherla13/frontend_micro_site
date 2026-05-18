@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Background pill -->
+  <rect width="200" height="60" rx="8" fill="#00864F"/>
+
+  <!-- Bank building columns -->
+  <rect x="14" y="22" width="6" height="20" rx="1" fill="white"/>
+  <rect x="22" y="22" width="6" height="20" rx="1" fill="white"/>
+  <rect x="30" y="22" width="6" height="20" rx="1" fill="white"/>
+
+  <!-- Roof triangle -->
+  <polygon points="12,22 38,22 25,12" fill="white"/>
+
+  <!-- Base line -->
+  <rect x="10" y="42" width="30" height="3" rx="1" fill="white"/>
+  <rect x="8" y="45" width="34" height="2" rx="1" fill="white"/>
+
+  <!-- Bank name text -->
+  <text x="52" y="38" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="white" letter-spacing="1">BANK</text>
+</svg>

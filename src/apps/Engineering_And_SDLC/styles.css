@@ -1,0 +1,170 @@
+/* Engineering_And_SDLC — scoped HSL design tokens + Tailwind utility mappings */
+
+[data-app="engineering-and-sdlc"] {
+  --background: 220 20% 97%;
+  --foreground: 222.2 84% 4.9%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+
+  --primary: 217.2 91.2% 59.8%;
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 222 47% 11%;
+  --secondary-foreground: 210 40% 98%;
+
+  --muted: 220 18% 94%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+
+  --accent: 214 100% 94%;
+  --accent-foreground: 217.2 91.2% 36%;
+
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 217.2 91.2% 59.8%;
+
+  --radius: 0.5rem;
+
+  --agent-pending: 215.4 16.3% 46.9%;
+  --agent-processing: 217.2 91.2% 59.8%;
+  --agent-completed: 142.1 76.2% 36.3%;
+  --agent-error: 0 84.2% 60.2%;
+
+  --risk-low: 142.1 76.2% 36.3%;
+  --risk-medium: 45.4 93.4% 47.5%;
+  --risk-high: 0 84.2% 60.2%;
+
+  --confidence-high: 142.1 76.2% 36.3%;
+  --confidence-medium: 45.4 93.4% 47.5%;
+  --confidence-low: 0 84.2% 60.2%;
+
+  --summary-surface: 0 0% 100%;
+  --summary-surface-strong: 214 100% 94%;
+  --summary-accent: 217.2 91.2% 59.8%;
+  --summary-border: 214.3 31.8% 88%;
+  --summary-shadow: 222 47% 11%;
+
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+/* Core surface mapping */
+[data-app="engineering-and-sdlc"] .bg-background { background-color: hsl(var(--background)); }
+[data-app="engineering-and-sdlc"] .text-background { color: hsl(var(--background)); }
+[data-app="engineering-and-sdlc"] .bg-foreground { background-color: hsl(var(--foreground)); }
+[data-app="engineering-and-sdlc"] .text-foreground { color: hsl(var(--foreground)); }
+[data-app="engineering-and-sdlc"] .text-foreground\/85 { color: hsl(var(--foreground) / 0.85); }
+[data-app="engineering-and-sdlc"] .bg-card { background-color: hsl(var(--card)); }
+[data-app="engineering-and-sdlc"] .bg-card\/60 { background-color: hsl(var(--card) / 0.6); }
+[data-app="engineering-and-sdlc"] .text-card-foreground { color: hsl(var(--card-foreground)); }
+[data-app="engineering-and-sdlc"] .bg-popover { background-color: hsl(var(--popover)); }
+[data-app="engineering-and-sdlc"] .text-popover-foreground { color: hsl(var(--popover-foreground)); }
+
+[data-app="engineering-and-sdlc"] .bg-primary { background-color: hsl(var(--primary)); }
+[data-app="engineering-and-sdlc"] .bg-primary\/80 { background-color: hsl(var(--primary) / 0.8); }
+[data-app="engineering-and-sdlc"] .bg-primary\/90 { background-color: hsl(var(--primary) / 0.9); }
+[data-app="engineering-and-sdlc"] .text-primary { color: hsl(var(--primary)); }
+[data-app="engineering-and-sdlc"] .text-primary-foreground { color: hsl(var(--primary-foreground)); }
+[data-app="engineering-and-sdlc"] .hover\:bg-primary:hover { background-color: hsl(var(--primary)); }
+[data-app="engineering-and-sdlc"] .hover\:bg-primary\/90:hover { background-color: hsl(var(--primary) / 0.9); }
+[data-app="engineering-and-sdlc"] .hover\:text-primary-foreground:hover { color: hsl(var(--primary-foreground)); }
+[data-app="engineering-and-sdlc"] .hover\:text-primary\/90:hover { color: hsl(var(--primary) / 0.9); }
+
+[data-app="engineering-and-sdlc"] .bg-secondary { background-color: hsl(var(--secondary)); }
+[data-app="engineering-and-sdlc"] .text-secondary-foreground { color: hsl(var(--secondary-foreground)); }
+[data-app="engineering-and-sdlc"] .hover\:bg-secondary:hover { background-color: hsl(var(--secondary)); }
+
+[data-app="engineering-and-sdlc"] .bg-muted { background-color: hsl(var(--muted)); }
+[data-app="engineering-and-sdlc"] .bg-muted\/30 { background-color: hsl(var(--muted) / 0.3); }
+[data-app="engineering-and-sdlc"] .bg-muted\/50 { background-color: hsl(var(--muted) / 0.5); }
+[data-app="engineering-and-sdlc"] .text-muted-foreground { color: hsl(var(--muted-foreground)); }
+[data-app="engineering-and-sdlc"] .text-muted-foreground\/50 { color: hsl(var(--muted-foreground) / 0.5); }
+[data-app="engineering-and-sdlc"] .hover\:bg-muted\/50:hover { background-color: hsl(var(--muted) / 0.5); }
+[data-app="engineering-and-sdlc"] .placeholder\:text-muted-foreground::placeholder { color: hsl(var(--muted-foreground)); }
+
+[data-app="engineering-and-sdlc"] .bg-accent { background-color: hsl(var(--accent)); }
+[data-app="engineering-and-sdlc"] .text-accent-foreground { color: hsl(var(--accent-foreground)); }
+[data-app="engineering-and-sdlc"] .hover\:bg-accent:hover { background-color: hsl(var(--accent)); }
+[data-app="engineering-and-sdlc"] .hover\:text-accent-foreground:hover { color: hsl(var(--accent-foreground)); }
+[data-app="engineering-and-sdlc"] .focus\:bg-accent:focus { background-color: hsl(var(--accent)); }
+[data-app="engineering-and-sdlc"] .focus\:text-accent-foreground:focus { color: hsl(var(--accent-foreground)); }
+
+[data-app="engineering-and-sdlc"] .bg-destructive { background-color: hsl(var(--destructive)); }
+[data-app="engineering-and-sdlc"] .bg-destructive\/10 { background-color: hsl(var(--destructive) / 0.1); }
+[data-app="engineering-and-sdlc"] .text-destructive { color: hsl(var(--destructive)); }
+[data-app="engineering-and-sdlc"] .text-destructive-foreground { color: hsl(var(--destructive-foreground)); }
+[data-app="engineering-and-sdlc"] .border-destructive { border-color: hsl(var(--destructive)); }
+[data-app="engineering-and-sdlc"] .border-destructive\/30 { border-color: hsl(var(--destructive) / 0.3); }
+
+[data-app="engineering-and-sdlc"] .border { border-color: hsl(var(--border)); }
+[data-app="engineering-and-sdlc"] .border-border { border-color: hsl(var(--border)); }
+[data-app="engineering-and-sdlc"] .border-border\/60 { border-color: hsl(var(--border) / 0.6); }
+[data-app="engineering-and-sdlc"] .border-input { border-color: hsl(var(--input)); }
+[data-app="engineering-and-sdlc"] .ring-ring { --tw-ring-color: hsl(var(--ring)); }
+[data-app="engineering-and-sdlc"] .focus-visible\:ring-ring:focus-visible { --tw-ring-color: hsl(var(--ring)); }
+[data-app="engineering-and-sdlc"] .ring-offset-background { --tw-ring-offset-color: hsl(var(--background)); }
+
+/* SDLC-specific tokens */
+[data-app="engineering-and-sdlc"] .text-agent-pending { color: hsl(var(--agent-pending)); }
+[data-app="engineering-and-sdlc"] .text-agent-processing { color: hsl(var(--agent-processing)); }
+[data-app="engineering-and-sdlc"] .bg-agent-processing { background-color: hsl(var(--agent-processing)); }
+[data-app="engineering-and-sdlc"] .bg-agent-processing\/5 { background-color: hsl(var(--agent-processing) / 0.05); }
+[data-app="engineering-and-sdlc"] .bg-agent-processing\/10 { background-color: hsl(var(--agent-processing) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-agent-processing { border-color: hsl(var(--agent-processing)); }
+[data-app="engineering-and-sdlc"] .border-agent-processing\/15 { border-color: hsl(var(--agent-processing) / 0.15); }
+[data-app="engineering-and-sdlc"] .border-agent-processing\/20 { border-color: hsl(var(--agent-processing) / 0.2); }
+[data-app="engineering-and-sdlc"] .border-agent-processing\/40 { border-color: hsl(var(--agent-processing) / 0.4); }
+[data-app="engineering-and-sdlc"] .ring-agent-processing\/20 { --tw-ring-color: hsl(var(--agent-processing) / 0.2); }
+[data-app="engineering-and-sdlc"] .text-agent-completed { color: hsl(var(--agent-completed)); }
+[data-app="engineering-and-sdlc"] .bg-agent-completed\/5 { background-color: hsl(var(--agent-completed) / 0.05); }
+[data-app="engineering-and-sdlc"] .bg-agent-completed\/10 { background-color: hsl(var(--agent-completed) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-agent-completed { border-color: hsl(var(--agent-completed)); }
+[data-app="engineering-and-sdlc"] .border-agent-completed\/30 { border-color: hsl(var(--agent-completed) / 0.3); }
+[data-app="engineering-and-sdlc"] .text-agent-error { color: hsl(var(--agent-error)); }
+[data-app="engineering-and-sdlc"] .bg-agent-error\/10 { background-color: hsl(var(--agent-error) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-agent-error { border-color: hsl(var(--agent-error)); }
+
+[data-app="engineering-and-sdlc"] .text-risk-low { color: hsl(var(--risk-low)); }
+[data-app="engineering-and-sdlc"] .bg-risk-low\/10 { background-color: hsl(var(--risk-low) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-risk-low\/30 { border-color: hsl(var(--risk-low) / 0.3); }
+[data-app="engineering-and-sdlc"] .text-risk-medium { color: hsl(var(--risk-medium)); }
+[data-app="engineering-and-sdlc"] .bg-risk-medium\/10 { background-color: hsl(var(--risk-medium) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-risk-medium\/30 { border-color: hsl(var(--risk-medium) / 0.3); }
+[data-app="engineering-and-sdlc"] .text-risk-high { color: hsl(var(--risk-high)); }
+[data-app="engineering-and-sdlc"] .bg-risk-high\/10 { background-color: hsl(var(--risk-high) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-risk-high\/30 { border-color: hsl(var(--risk-high) / 0.3); }
+
+[data-app="engineering-and-sdlc"] .text-confidence-high { color: hsl(var(--confidence-high)); }
+[data-app="engineering-and-sdlc"] .bg-confidence-high\/10 { background-color: hsl(var(--confidence-high) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-confidence-high\/30 { border-color: hsl(var(--confidence-high) / 0.3); }
+[data-app="engineering-and-sdlc"] .text-confidence-medium { color: hsl(var(--confidence-medium)); }
+[data-app="engineering-and-sdlc"] .bg-confidence-medium\/10 { background-color: hsl(var(--confidence-medium) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-confidence-medium\/30 { border-color: hsl(var(--confidence-medium) / 0.3); }
+[data-app="engineering-and-sdlc"] .text-confidence-low { color: hsl(var(--confidence-low)); }
+[data-app="engineering-and-sdlc"] .bg-confidence-low\/10 { background-color: hsl(var(--confidence-low) / 0.1); }
+[data-app="engineering-and-sdlc"] .border-confidence-low\/30 { border-color: hsl(var(--confidence-low) / 0.3); }
+
+[data-app="engineering-and-sdlc"] .bg-summary-surface { background-color: hsl(var(--summary-surface)); }
+[data-app="engineering-and-sdlc"] .bg-summary-surface-strong { background-color: hsl(var(--summary-surface-strong)); }
+[data-app="engineering-and-sdlc"] .text-summary-accent { color: hsl(var(--summary-accent)); }
+[data-app="engineering-and-sdlc"] .text-summary-accent\/70 { color: hsl(var(--summary-accent) / 0.7); }
+[data-app="engineering-and-sdlc"] .bg-summary-accent { background-color: hsl(var(--summary-accent)); }
+[data-app="engineering-and-sdlc"] .border-summary-border { border-color: hsl(var(--summary-border)); }
+[data-app="engineering-and-sdlc"] .ring-summary-border { --tw-ring-color: hsl(var(--summary-border)); }
+[data-app="engineering-and-sdlc"] .focus-visible\:ring-summary-accent:focus-visible { --tw-ring-color: hsl(var(--summary-accent)); }
+[data-app="engineering-and-sdlc"] .shadow-summary { box-shadow: 0 14px 38px -22px hsl(var(--summary-shadow) / 0.65); }
+
+/* Custom scrollbar */
+[data-app="engineering-and-sdlc"] .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+[data-app="engineering-and-sdlc"] .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+[data-app="engineering-and-sdlc"] .custom-scrollbar::-webkit-scrollbar-thumb { background: hsl(var(--muted-foreground) / 0.3); border-radius: 3px; }
+[data-app="engineering-and-sdlc"] .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: hsl(var(--muted-foreground) / 0.5); }

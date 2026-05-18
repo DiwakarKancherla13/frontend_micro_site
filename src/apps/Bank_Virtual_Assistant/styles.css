@@ -1,0 +1,47 @@
+/* Scoped LBG-Fraud theme: override shadcn HSL tokens within this app only. */
+[data-app="lbg-fraud"] {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 10%;
+  --primary: 156 100% 26%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 206 72% 20%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 0 0% 40%;
+  --accent: 156 100% 26%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 18% 88%;
+  --input: 214 18% 88%;
+  --ring: 156 100% 26%;
+  --radius: 0.75rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+[data-app="lbg-fraud"] .chat-scrollbar::-webkit-scrollbar { width: 6px; }
+[data-app="lbg-fraud"] .chat-scrollbar::-webkit-scrollbar-track { background: transparent; }
+[data-app="lbg-fraud"] .chat-scrollbar::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 3px; }
+[data-app="lbg-fraud"] .chat-scrollbar::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+@keyframes lbgfraud-slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+[data-app="lbg-fraud"] .animate-slide-up { animation: lbgfraud-slideUp 0.3s ease-out; }
+
+@keyframes lbgfraud-messageIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+[data-app="lbg-fraud"] .animate-message-in { animation: lbgfraud-messageIn 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+
+@keyframes lbgfraud-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+[data-app="lbg-fraud"] .animate-pulse-slow { animation: lbgfraud-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }

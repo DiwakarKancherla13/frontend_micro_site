@@ -1,0 +1,146 @@
+/* Lending Origination and Credit Assist — scoped styles (plain CSS, HSL tokens mirrored from source project) */
+
+.lending-origination-root {
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+
+  --primary: 222 47% 20%;
+  --primary-foreground: 210 40% 98%;
+
+  --secondary: 214 32% 91%;
+  --secondary-foreground: 222 47% 20%;
+
+  --muted: 214 32% 96%;
+  --muted-foreground: 215 16% 47%;
+
+  --accent: 214 32% 91%;
+  --accent-foreground: 222 47% 20%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --success: 142 76% 36%;
+  --success-foreground: 0 0% 100%;
+
+  --warning: 38 92% 50%;
+  --warning-foreground: 0 0% 100%;
+
+  --info: 199 89% 48%;
+  --info-foreground: 0 0% 100%;
+
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 222 47% 20%;
+
+  --radius: 0.5rem;
+
+  --gradient-primary: linear-gradient(135deg, hsl(222, 47%, 20%) 0%, hsl(222, 47%, 30%) 100%);
+  --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(210, 20%, 98%) 100%);
+  --gradient-hero: linear-gradient(135deg, hsl(222, 47%, 15%) 0%, hsl(222, 47%, 25%) 50%, hsl(210, 50%, 35%) 100%);
+
+  --shadow-sm: 0 1px 2px 0 hsl(222 47% 11% / 0.05);
+  --shadow-md: 0 4px 6px -1px hsl(222 47% 11% / 0.1), 0 2px 4px -2px hsl(222 47% 11% / 0.1);
+  --shadow-lg: 0 10px 15px -3px hsl(222 47% 11% / 0.1), 0 4px 6px -4px hsl(222 47% 11% / 0.1);
+  --shadow-card: 0 1px 3px 0 hsl(222 47% 11% / 0.1), 0 1px 2px -1px hsl(222 47% 11% / 0.1);
+
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Map HSL tokens to Tailwind classes used in this app */
+.lending-origination-root .bg-background { background-color: hsl(var(--background)); }
+.lending-origination-root .text-background { color: hsl(var(--background)); }
+.lending-origination-root .bg-foreground { background-color: hsl(var(--foreground)); }
+.lending-origination-root .text-foreground { color: hsl(var(--foreground)); }
+.lending-origination-root .bg-card { background-color: hsl(var(--card)); }
+.lending-origination-root .text-card-foreground { color: hsl(var(--card-foreground)); }
+.lending-origination-root .bg-popover { background-color: hsl(var(--popover)); }
+.lending-origination-root .text-popover-foreground { color: hsl(var(--popover-foreground)); }
+.lending-origination-root .bg-primary { background-color: hsl(var(--primary)); }
+.lending-origination-root .text-primary { color: hsl(var(--primary)); }
+.lending-origination-root .text-primary-foreground { color: hsl(var(--primary-foreground)); }
+.lending-origination-root .bg-primary-foreground { background-color: hsl(var(--primary-foreground)); }
+.lending-origination-root .border-primary { border-color: hsl(var(--primary)); }
+.lending-origination-root .bg-secondary { background-color: hsl(var(--secondary)); }
+.lending-origination-root .text-secondary-foreground { color: hsl(var(--secondary-foreground)); }
+.lending-origination-root .bg-muted { background-color: hsl(var(--muted)); }
+.lending-origination-root .text-muted-foreground { color: hsl(var(--muted-foreground)); }
+.lending-origination-root .bg-accent { background-color: hsl(var(--accent)); }
+.lending-origination-root .text-accent-foreground { color: hsl(var(--accent-foreground)); }
+.lending-origination-root .bg-destructive { background-color: hsl(var(--destructive)); }
+.lending-origination-root .text-destructive { color: hsl(var(--destructive)); }
+.lending-origination-root .text-destructive-foreground { color: hsl(var(--destructive-foreground)); }
+.lending-origination-root .border-border { border-color: hsl(var(--border)); }
+.lending-origination-root .border-input { border-color: hsl(var(--input)); }
+.lending-origination-root .ring-ring { --tw-ring-color: hsl(var(--ring)); }
+.lending-origination-root .focus-visible\:ring-ring:focus-visible { --tw-ring-color: hsl(var(--ring)); }
+
+/* Status semantic colors */
+.lending-origination-root .text-success { color: hsl(var(--success)); }
+.lending-origination-root .text-success-foreground { color: hsl(var(--success-foreground)); }
+.lending-origination-root .bg-success { background-color: hsl(var(--success)); }
+.lending-origination-root .border-success { border-color: hsl(var(--success)); }
+.lending-origination-root .bg-success\/10 { background-color: hsl(var(--success) / 0.1); }
+.lending-origination-root .bg-success\/5 { background-color: hsl(var(--success) / 0.05); }
+.lending-origination-root .border-success\/30 { border-color: hsl(var(--success) / 0.3); }
+
+.lending-origination-root .text-warning { color: hsl(var(--warning)); }
+.lending-origination-root .bg-warning { background-color: hsl(var(--warning)); }
+.lending-origination-root .border-warning { border-color: hsl(var(--warning)); }
+.lending-origination-root .bg-warning\/10 { background-color: hsl(var(--warning) / 0.1); }
+.lending-origination-root .bg-warning\/5 { background-color: hsl(var(--warning) / 0.05); }
+.lending-origination-root .border-warning\/30 { border-color: hsl(var(--warning) / 0.3); }
+
+.lending-origination-root .text-info { color: hsl(var(--info)); }
+.lending-origination-root .bg-info { background-color: hsl(var(--info)); }
+.lending-origination-root .border-info { border-color: hsl(var(--info)); }
+.lending-origination-root .bg-info\/10 { background-color: hsl(var(--info) / 0.1); }
+.lending-origination-root .bg-info\/5 { background-color: hsl(var(--info) / 0.05); }
+.lending-origination-root .border-info\/30 { border-color: hsl(var(--info) / 0.3); }
+
+/* Banking custom components */
+.lending-origination-root .banking-card {
+  background-color: hsl(var(--card));
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  box-shadow: var(--shadow-card);
+}
+.lending-origination-root .banking-card-elevated {
+  background-color: hsl(var(--card));
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  box-shadow: var(--shadow-md);
+}
+.lending-origination-root .gradient-primary { background: var(--gradient-primary); }
+.lending-origination-root .gradient-hero { background: var(--gradient-hero); }
+.lending-origination-root .gradient-card { background: var(--gradient-card); }
+.lending-origination-root .shadow-banking-sm { box-shadow: var(--shadow-sm); }
+.lending-origination-root .shadow-banking-md { box-shadow: var(--shadow-md); }
+.lending-origination-root .shadow-banking-lg { box-shadow: var(--shadow-lg); }
+
+/* Animations */
+.lending-origination-root .animate-fade-in { animation: lending-fadeIn 0.3s ease-out; }
+.lending-origination-root .animate-slide-up { animation: lending-slideUp 0.4s ease-out; }
+.lending-origination-root .animate-pulse-subtle { animation: lending-pulseSubtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+
+@keyframes lending-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes lending-slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes lending-pulseSubtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}

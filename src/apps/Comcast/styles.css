@@ -1,0 +1,395 @@
+[data-app="comcast"] {
+  color-scheme: light;
+  --ink: #080f1e;
+  --muted: #50618d;
+  --panel: #ffffff;
+  --line: #d9e1f2;
+  --blue: #4169f3;
+  --blue-dark: #2f49ce;
+  --success: #1fc77a;
+  --shadow: 0 20px 40px rgba(40, 64, 154, 0.16);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}[data-app="comcast"] {
+  box-sizing: border-box;
+}[data-app="comcast"] html, [data-app="comcast"] body {
+  height: 100%;
+}[data-app="comcast"] {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  background: #f6f8fc;
+}[data-app="comcast"] button, [data-app="comcast"] textarea {
+  font: inherit;
+}[data-app="comcast"] .app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fbfcff;
+}[data-app="comcast"] .topbar {
+  position: relative;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 clamp(18px, 6vw, 52px);
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid #eef2fb;
+  flex: 0 0 auto;
+}[data-app="comcast"] .brand-area {
+  width: min(100%, 738px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}[data-app="comcast"] .brand-area h1 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 700;
+  white-space: nowrap;
+}[data-app="comcast"] .brand-divider {
+  width: 1px;
+  height: 28px;
+  background: #dce3f2;
+}[data-app="comcast"] .brand-logo {
+  display: block;
+  object-fit: contain;
+  flex: 0 0 auto;
+  background: #ffffff;
+}[data-app="comcast"] .comcast-logo {
+  width: 49px;
+  height: 34px;
+}[data-app="comcast"] .firstsource-logo {
+  width: 64px;
+  height: 34px;
+}[data-app="comcast"] .new-chat {
+  position: absolute;
+  right: max(18px, calc((100vw - 736px) / 2));
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #4e6094;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}[data-app="comcast"] .new-chat:hover {
+  background: #eef4ff;
+  color: var(--blue-dark);
+}[data-app="comcast"] .new-chat svg, [data-app="comcast"] .online svg, [data-app="comcast"] .send-button svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}[data-app="comcast"] .chat-stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px clamp(14px, 4vw, 40px);
+  background: #f6f8fc;
+}[data-app="comcast"] .chat-box {
+  width: min(100%, 736px);
+  height: min(640px, calc(100vh - 106px));
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dce5f2;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 42% 18%, rgba(255, 255, 255, 0.65), transparent 28%),
+    linear-gradient(115deg, #f0eafa 0%, #eaf1f9 78%);
+  box-shadow: 0 18px 45px rgba(40, 64, 154, 0.12);
+}[data-app="comcast"] .conversation {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 44px 36px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}[data-app="comcast"] .conversation.has-messages {
+  padding-top: 28px;
+}[data-app="comcast"] .welcome {
+  margin: auto;
+  text-align: center;
+  transform: translateY(-18px);
+}[data-app="comcast"] .support-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #4d7bf7, #3a42df);
+  box-shadow: var(--shadow);
+}[data-app="comcast"] .support-icon svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}[data-app="comcast"] .welcome h2 {
+  margin: 0;
+  font-size: clamp(20px, 3.5vw, 22px);
+  line-height: 1.25;
+  letter-spacing: 0;
+}[data-app="comcast"] .welcome p {
+  margin: 10px 0 18px;
+  color: #4d5f9a;
+  font-size: 15px;
+  line-height: 1.45;
+}[data-app="comcast"] .online {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #445585;
+  font-size: 12px;
+}[data-app="comcast"] .online svg {
+  color: var(--success);
+}[data-app="comcast"] .message-row {
+  display: flex;
+  width: 100%;
+}[data-app="comcast"] .message-row.user {
+  justify-content: flex-end;
+}[data-app="comcast"] .message-row.agent {
+  justify-content: flex-start;
+}[data-app="comcast"] .message {
+  max-width: min(620px, 86%);
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.48;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}[data-app="comcast"] .message-row.user .message {
+  color: #ffffff;
+  background: var(--blue);
+  border-bottom-right-radius: 3px;
+}[data-app="comcast"] .message-row.agent .message {
+  color: #25345e;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(207, 217, 239, 0.86);
+  border-bottom-left-radius: 3px;
+  box-shadow: 0 8px 24px rgba(45, 69, 143, 0.08);
+}[data-app="comcast"] .message.error-message {
+  color: #7a271a;
+  background: #fff3f0;
+  border-color: #f4b6ad;
+}[data-app="comcast"] .message.thinking {
+  color: #5b6b9e;
+}[data-app="comcast"] .typing-dots {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}[data-app="comcast"] .typing-dots span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 1s infinite ease-in-out;
+}[data-app="comcast"] .typing-dots span:nth-child(2) {
+  animation-delay: 0.14s;
+}[data-app="comcast"] .typing-dots span:nth-child(3) {
+  animation-delay: 0.28s;
+}@keyframes pulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+
+  40% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+.composer-panel  {
+  background: rgba(255, 255, 255, 0.82);
+  border-top: 1px solid #edf2fb;
+  padding: 12px 14px;
+  flex: 0 0 auto;
+}
+
+.composer  {
+  width: 100%;
+  margin: 0 auto;
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 8px 7px 12px;
+  background: var(--panel);
+  border: 1px solid #d5dfef;
+  border-radius: 15px;
+  box-shadow: 0 10px 24px rgba(52, 115, 226, 0.08);
+}
+
+.composer:focus-within  {
+  border-color: #55a4ff;
+  box-shadow: 0 0 0 4px rgba(65, 105, 243, 0.12);
+}
+
+textarea  {
+  flex: 1;
+  min-width: 0;
+  max-height: 132px;
+  resize: none;
+  border: 0;
+  outline: 0;
+  color: #203159;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.45;
+  padding: 8px 0;
+}
+
+textarea::placeholder  {
+  color: #52679d;
+}
+
+.send-button  {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: #526696;
+  background: #e8edf6;
+  cursor: pointer;
+  transition:
+    color 140ms ease,
+    background 140ms ease,
+    transform 140ms ease;
+}
+
+.send-button:hover  {
+  color: #ffffff;
+  background: var(--blue);
+}
+
+.send-button:active  {
+  transform: scale(0.96);
+}
+
+.send-button:disabled  {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+.input-help  {
+  margin: 8px 0 0;
+  text-align: center;
+  color: #536697;
+  font-size: 10px;
+}
+
+.sr-only  {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 720px)  {
+  .topbar {
+    position: static;
+    justify-content: space-between;
+    padding-inline: 14px;
+    gap: 10px;
+  }
+
+  .brand-area {
+    width: auto;
+    gap: 9px;
+  }
+
+  .firstsource-logo,
+  .brand-divider:nth-of-type(2) {
+    display: none;
+  }
+
+  .brand-area h1 {
+    font-size: 14px;
+  }
+
+  .new-chat {
+    position: static;
+  }
+
+  .new-chat span {
+    display: none;
+  }
+
+  .chat-stage {
+    padding: 12px;
+  }
+
+  .chat-box {
+    height: calc(100vh - 82px);
+    min-height: 430px;
+    border-radius: 14px;
+  }
+
+  .conversation {
+    padding-inline: 16px;
+  }
+
+  .welcome {
+    transform: none;
+  }
+
+  .welcome p br {
+    display: none;
+  }
+
+  .message {
+    max-width: 92%;
+  }
+
+  .composer-panel {
+    padding-inline: 12px;
+  }
+}
+
+@media (max-width: 480px)  {
+  .chat-stage {
+    padding: 10px;
+  }
+
+  .comcast-logo {
+    width: 50px;
+  }
+
+  .brand-divider {
+    height: 24px;
+  }
+
+  .support-icon {
+    width: 58px;
+    height: 58px;
+  }
+}

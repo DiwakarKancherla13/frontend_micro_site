@@ -1,0 +1,77 @@
+/* Contact Centre Reimagination — scoped extras */
+
+@theme inline {
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+}
+
+:root {
+  --success: oklch(0.72 0.17 150);
+  --success-foreground: oklch(1 0 0);
+  --warning: oklch(0.78 0.16 75);
+  --warning-foreground: oklch(0.15 0.02 250);
+  --glass-bg: 220 20% 100% / 0.7;
+  --glass-border: 220 20% 90% / 0.5;
+  --glass-blur: 20px;
+}
+
+.dark {
+  --success: oklch(0.72 0.17 150);
+  --success-foreground: oklch(1 0 0);
+  --warning: oklch(0.78 0.16 75);
+  --warning-foreground: oklch(0.15 0.02 250);
+  --glass-bg: 225 25% 18% / 0.9;
+  --glass-border: 225 25% 30% / 0.6;
+  --glass-blur: 24px;
+}
+
+@utility glass {
+  background: hsl(var(--glass-bg));
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid hsl(var(--glass-border));
+}
+
+@utility glass-strong {
+  background: hsl(var(--glass-bg));
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid hsl(var(--glass-border));
+}
+
+@utility gradient-primary {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility glow-primary {
+  box-shadow:
+    0 0 20px color-mix(in oklab, var(--primary) 40%, transparent),
+    0 0 40px color-mix(in oklab, var(--primary) 20%, transparent),
+    0 0 60px color-mix(in oklab, var(--primary) 10%, transparent);
+}
+
+@utility glow-accent {
+  box-shadow:
+    0 0 20px color-mix(in oklab, var(--accent) 40%, transparent),
+    0 0 40px color-mix(in oklab, var(--accent) 20%, transparent);
+}
+
+@keyframes ccr-pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 0.4; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+.animate-pulse-ring {
+  animation: ccr-pulse-ring 2s ease-in-out infinite;
+}

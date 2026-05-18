@@ -1,0 +1,15 @@
+[data-app="mortgage-assistance"] {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+[data-app="mortgage-assistance"] .bg-usb-navy { background-color: #002855; }
+[data-app="mortgage-assistance"] .bg-usb-red { background-color: #CC0000; }
+[data-app="mortgage-assistance"] .bg-usb-lightblue { background-color: #E8F0F7; }
+[data-app="mortgage-assistance"] .bg-usb-gray { background-color: #F5F6F8; }
+[data-app="mortgage-assistance"] .text-usb-navy { color: #002855; }
+[data-app="mortgage-assistance"] .text-usb-red { color: #CC0000; }
+[data-app="mortgage-assistance"] .text-usb-lightblue { color: #E8F0F7; }
+[data-app="mortgage-assistance"] .border-usb-red { border-color: #CC0000; }
+[data-app="mortgage-assistance"] .border-usb-navy { border-color: #002855; }
+[data-app="mortgage-assistance"] .hover\:bg-usb-navy:hover { background-color: #002855; }
+[data-app="mortgage-assistance"] .hover\:bg-usb-red:hover { background-color: #CC0000; }
+[data-app="mortgage-assistance"] .hover\:text-usb-red:hover { color: #CC0000; }

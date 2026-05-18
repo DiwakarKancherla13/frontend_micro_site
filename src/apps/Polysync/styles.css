@@ -1,0 +1,72 @@
+/* Highlight styles inside policy text */
+.policy-text span.duplicate {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.policy-text span.conflicting {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.policy-text span.missing {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.policy-text span.outdated {
+  background: #ede9fe;
+  color: #6d28d9;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* Legend pills */
+.legend {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.legend.duplicate {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.legend.conflicting {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.legend.missing {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.legend.outdated {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+.chat-row {
+  position: relative;
+}
+
+.chat-actions {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: flex;
+  gap: 4px;
+  z-index: 10;        
+  opacity: 0;
+}
+
+.chat-row:hover .chat-actions {
+  opacity: 1;
+}

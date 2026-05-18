@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+[data-app="intelligent-pricing-and-risk-orchestration"] {
+  --background: hsl(210 20% 98%);
+  --foreground: hsl(222 47% 11%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(222 47% 11%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(222 47% 11%);
+  --primary: hsl(217 91% 25%);
+  --primary-foreground: hsl(210 40% 98%);
+  --secondary: hsl(210 40% 96%);
+  --secondary-foreground: hsl(222 47% 11%);
+  --muted: hsl(210 40% 96%);
+  --muted-foreground: hsl(215 16% 47%);
+  --accent: hsl(174 72% 40%);
+  --accent-foreground: hsl(0 0% 100%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(210 40% 98%);
+  --success: hsl(142 71% 45%);
+  --success-foreground: hsl(0 0% 100%);
+  --warning: hsl(38 92% 50%);
+  --warning-foreground: hsl(0 0% 100%);
+  --border: hsl(214 32% 91%);
+  --input: hsl(214 32% 91%);
+  --ring: hsl(217 91% 25%);
+  --radius: 0.75rem;
+  --sidebar: hsl(222 47% 11%);
+  --sidebar-background: hsl(222 47% 11%);
+  --sidebar-foreground: hsl(210 40% 98%);
+  --sidebar-primary: hsl(174 72% 40%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(217 33% 17%);
+  --sidebar-accent-foreground: hsl(210 40% 98%);
+  --sidebar-border: hsl(217 33% 17%);
+  --sidebar-ring: hsl(174 72% 40%);
+  --gradient-primary: linear-gradient(135deg, hsl(217, 91%, 25%) 0%, hsl(217, 91%, 35%) 100%);
+  --gradient-accent: linear-gradient(135deg, hsl(174, 72%, 40%) 0%, hsl(174, 72%, 50%) 100%);
+  --gradient-hero: linear-gradient(135deg, hsl(222, 47%, 11%) 0%, hsl(217, 91%, 25%) 100%);
+  --shadow-card: 0 1px 3px 0 hsl(222 47% 11% / 0.1), 0 1px 2px -1px hsl(222 47% 11% / 0.1);
+  font-family: 'Inter', sans-serif;
+}
+
+[data-app="intelligent-pricing-and-risk-orchestration"] .text-success { color: hsl(142 71% 45%); }
+[data-app="intelligent-pricing-and-risk-orchestration"] .bg-success { background-color: hsl(142 71% 45%); }
+[data-app="intelligent-pricing-and-risk-orchestration"] .text-warning { color: hsl(38 92% 50%); }
+[data-app="intelligent-pricing-and-risk-orchestration"] .bg-warning { background-color: hsl(38 92% 50%); }
+
+[data-app="intelligent-pricing-and-risk-orchestration"] .card-elevated {
+  background: var(--card);
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+[data-app="intelligent-pricing-and-risk-orchestration"] .gradient-primary { background: var(--gradient-primary); }
+[data-app="intelligent-pricing-and-risk-orchestration"] .gradient-accent { background: var(--gradient-accent); }
+[data-app="intelligent-pricing-and-risk-orchestration"] .gradient-hero { background: var(--gradient-hero); }
+
+[data-app="intelligent-pricing-and-risk-orchestration"] .status-active,
+[data-app="intelligent-pricing-and-risk-orchestration"] .status-approved {
+  background: hsl(142 71% 45% / 0.1);
+  color: hsl(142 71% 45%);
+  border: 1px solid hsl(142 71% 45% / 0.2);
+}
+[data-app="intelligent-pricing-and-risk-orchestration"] .status-pending {
+  background: hsl(38 92% 50% / 0.1);
+  color: hsl(38 92% 50%);
+  border: 1px solid hsl(38 92% 50% / 0.2);
+}
+[data-app="intelligent-pricing-and-risk-orchestration"] .status-rejected {
+  background: hsl(0 84% 60% / 0.1);
+  color: hsl(0 84% 60%);
+  border: 1px solid hsl(0 84% 60% / 0.2);
+}
+[data-app="intelligent-pricing-and-risk-orchestration"] .status-expired {
+  background: var(--muted);
+  color: var(--muted-foreground);
+  border: 1px solid var(--border);
+}
+
+[data-app="intelligent-pricing-and-risk-orchestration"] .animate-fade-in { animation: ipro-fadeIn 0.3s ease-out; }
+[data-app="intelligent-pricing-and-risk-orchestration"] .animate-slide-up { animation: ipro-slideUp 0.4s ease-out; }
+
+@keyframes ipro-fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ipro-slideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
